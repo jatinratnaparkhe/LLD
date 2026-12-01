@@ -194,7 +194,7 @@ sequenceDiagram
     G->>B: placePiece(row, col, symbol)
     alt Invalid move
         B-->>G: IllegalArgumentException
-        G-->>Client: Reject; retain turn
+        G-->>Client: Reject and retain turn
     else Valid move
         B-->>G: Piece placed
         G->>W: checkWinner(board, move)
