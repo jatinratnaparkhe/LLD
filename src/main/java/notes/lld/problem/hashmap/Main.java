@@ -42,5 +42,24 @@ public class Main {
         } catch (IllegalArgumentException e) {
             System.out.println("Invalid capacity: " + e.getMessage());
         }
+
+        MyHashMap<Integer, String> mapper = new MyHashMap<>();
+
+        for (int i = 1; i <= 13; i++) {
+            mapper.put(i, "Value " + i);
+
+            System.out.println(
+                    "Size: " + mapper.size()
+                            + ", Capacity: " + mapper.capacity()
+            );
+        }
+
+        System.out.println(mapper.get(5));
+        System.out.println(mapper.get(13));
+
+        mapper.put(5, "Updated value");
+
+        System.out.println("Size: " + mapper.size());
+        System.out.println(mapper.get(5));
     }
 }
